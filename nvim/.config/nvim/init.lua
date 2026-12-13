@@ -8,6 +8,8 @@ vim.opt.expandtab = true
 
 vim.opt.number = true
 
+vim.opt.wrapscan = false
+
 vim.opt.ignorecase = true
 vim.opt.smartcase = true
 vim.opt.hlsearch = true
